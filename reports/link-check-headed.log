@@ -1,0 +1,31 @@
+ 1/28 ok            anfCrew       $33.95 $39.95
+ 2/28 blocked       anfLogoQZ     
+ 3/28 blocked       anfKnitQZ     
+ 4/28 blocked       anfRugby      
+ 5/28 blocked       anfTee        
+ 6/28 blocked       anfLS         
+ 7/28 blocked       anfWaffle     
+ 8/28 blocked       anfSweater    
+ 9/28 blocked       anfHenley     
+10/28 blocked       anfZip        
+11/28 blocked       anfSherpa     
+12/28 blocked       anfPolo       
+13/28 blocked       rlRugby       
+14/28 blocked       rlPolo        
+15/28 blocked       anfFlannel    
+16/28 blocked       anfDenimJkt   
+17/28 blocked       anfPuffer     
+18/28 blocked       anfLeather    
+19/28 blocked       anfSweats     
+20/28 blocked       anfBaggy      
+21/28 blocked       anfUltra      
+22/28 blocked       anfTwill      
+23/28 blocked       anfChino      
+24/28 blocked       anfGolf       
+25/28 blocked       anfJogger     
+26/28 blocked       adiFire       
+27/28 blocked       samba         
+28/28 blocked       jester        
+
+ok: 25 · redirected: 1 · price changed: 2 · not found: 0 · blocked: 27 · error: 0
+Wrote reports/link-report.md and reports/link-report.json. No data was changed.

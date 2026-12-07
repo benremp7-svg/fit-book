@@ -1,0 +1,1285 @@
+{
+  "checkedAt": "2026-12-07",
+  "results": [
+    {
+      "id": "anfHood",
+      "brand": "Abercrombie Kids",
+      "name": "Essential Icon Hoodie",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/essential-icon-hoodie-54979320",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/essential-icon-hoodie-54979320",
+      "httpStatus": 200,
+      "title": "boys essential icon hoodie | boys tops | Abercrombie.com",
+      "nameMatch": true,
+      "priceOnFile": 38.2,
+      "pricesFound": [
+        38.2,
+        44.95
+      ],
+      "priceSeen": 38.2,
+      "colorsOnPage": [],
+      "colorsMissing": [
+        "Light Gray",
+        "Brown",
+        "Chocolate Mousse"
+      ],
+      "status": "ok",
+      "notes": [
+        "network never went idle",
+        "Color names not seen on the page: Light Gray, Brown, Chocolate Mousse."
+      ]
+    },
+    {
+      "id": "anfCrew",
+      "brand": "Abercrombie Kids",
+      "name": "Essential Icon Crew Sweatshirt",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/essential-icon-crew-sweatshirt-63784825",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/essential-icon-crew-sweatshirt-63784825",
+      "httpStatus": 200,
+      "title": "boys essential icon crew sweatshirt | boys tops | Abercrombie.com",
+      "nameMatch": true,
+      "priceOnFile": 33.95,
+      "pricesFound": [
+        33.95,
+        39.95
+      ],
+      "priceSeen": 33.95,
+      "colorsOnPage": [
+        "Light Gray",
+        "Black"
+      ],
+      "colorsMissing": [],
+      "status": "ok",
+      "notes": [
+        "network never went idle"
+      ]
+    },
+    {
+      "id": "anfLogoQZ",
+      "brand": "Abercrombie Kids",
+      "name": "Logo Quarter-Zip Sweatshirt",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/logo-quarter-zip-sweatshirt-63892896",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/logo-quarter-zip-sweatshirt-63892896",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 34.96,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "anfKnitQZ",
+      "brand": "Abercrombie Kids",
+      "name": "Icon Knit Mock Neck Quarter-Zip",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/icon-quarter-zip-63765352",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/icon-quarter-zip-63765352",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 23.97,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "anfRugby",
+      "brand": "Abercrombie Kids",
+      "name": "Long-Sleeve Rugby Polo",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/long-sleeve-rugby-polo-63355821",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/long-sleeve-rugby-polo-63355821",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 38.2,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "anfTee",
+      "brand": "Abercrombie Kids",
+      "name": "Essential Icon Crew Tee",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/essential-icon-tee-53478830",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/essential-icon-tee-53478830",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 17.95,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "anfLS",
+      "brand": "Abercrombie Kids",
+      "name": "Essential Washed Long-Sleeve Tee",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/essential-washed-long-sleeve-icon-crew-tee-63287323",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/essential-washed-long-sleeve-icon-crew-tee-63287323",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 16.95,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "anfWaffle",
+      "brand": "Abercrombie Kids",
+      "name": "Waffle Hooded Sweater",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/waffle-hooded-sweater-64165820",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/waffle-hooded-sweater-64165820",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 42.45,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "anfSweater",
+      "brand": "Abercrombie Kids",
+      "name": "Crew Sweater",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/crew-sweater-63783826",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/crew-sweater-63783826",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 38.2,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "anfHenley",
+      "brand": "Abercrombie Kids",
+      "name": "Henley Sweater",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/henley-sweater-64143837",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/henley-sweater-64143837",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 29.97,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "anfZip",
+      "brand": "Abercrombie Kids",
+      "name": "Essential Icon Full-Zip Hoodie",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/essential-icon-full-zip-hoodie-56034822",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/essential-icon-full-zip-hoodie-56034822",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 42.45,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "anfSherpa",
+      "brand": "Abercrombie Kids",
+      "name": "Reversible Hooded Sherpa Jacket",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/hooded-full-zip-sherpa-jacket-63616323",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/hooded-full-zip-sherpa-jacket-63616323",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 41.97,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "anfPolo",
+      "brand": "Abercrombie Kids",
+      "name": "Icon Pique Polo",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/icon-pique-polo-55961841",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/icon-pique-polo-55961841",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 19.56,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "nikeCrew",
+      "brand": "Nike",
+      "name": "Club Fleece Big Kids’ Sweatshirt",
+      "url": "https://www.nike.com/t/sportswear-club-fleece-big-kids-sweatshirt-W4npl0/FD3006-410",
+      "finalUrl": "https://www.nike.com/t/sportswear-club-fleece-big-kids-sweatshirt-d4eHyiyL/FD3006-410",
+      "httpStatus": 200,
+      "title": "Nike Sportswear Club Fleece Big Kids' Sweatshirt. Nike.com",
+      "nameMatch": true,
+      "priceOnFile": 40,
+      "pricesFound": [
+        40
+      ],
+      "priceSeen": 40,
+      "colorsOnPage": [
+        "Midnight Navy"
+      ],
+      "colorsMissing": [
+        "Camo Green",
+        "University Red"
+      ],
+      "status": "redirected",
+      "notes": [
+        "network never went idle",
+        "Color names not seen on the page: Camo Green, University Red."
+      ]
+    },
+    {
+      "id": "nikeTee",
+      "brand": "Nike",
+      "name": "Sportswear Big Kids’ T-Shirt (embroidered logo)",
+      "url": "https://www.nike.com/t/sportswear-big-kids-t-shirt-cc0gBizY/FZ5177-497",
+      "finalUrl": "https://www.nike.com/t/sportswear-big-kids-t-shirt-cc0gBizY/FZ5177-497",
+      "httpStatus": 200,
+      "title": "Nike Sportswear Big Kids' T-Shirt. Nike.com",
+      "nameMatch": true,
+      "priceOnFile": 12.97,
+      "pricesFound": [
+        12.97
+      ],
+      "priceSeen": 12.97,
+      "colorsOnPage": [],
+      "colorsMissing": [
+        "White",
+        "Black",
+        "Cave Stone",
+        "Linen"
+      ],
+      "status": "ok",
+      "notes": [
+        "Color names not seen on the page: White, Black, Cave Stone, Linen."
+      ]
+    },
+    {
+      "id": "rlRugby",
+      "brand": "Ralph Lauren",
+      "name": "The Iconic Rugby Shirt (Boys 8–20)",
+      "url": "https://www.ralphlauren.com/boys-clothing-polo-shirts/the-iconic-rugby-shirt/662767.html",
+      "finalUrl": "https://www.ralphlauren.com/boys-clothing-polo-shirts/the-iconic-rugby-shirt/662767.html",
+      "httpStatus": 307,
+      "title": "Access to this page has been denied",
+      "nameMatch": false,
+      "priceOnFile": 69.5,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "rlPolo",
+      "brand": "Ralph Lauren",
+      "name": "The Iconic Mesh Polo (Boys 8–20)",
+      "url": "https://www.ralphlauren.com/boys-clothing-polo-shirts/the-iconic-mesh-polo-shirt/88973.html",
+      "finalUrl": "https://www.ralphlauren.com/boys-clothing-polo-shirts/the-iconic-mesh-polo-shirt/88973.html",
+      "httpStatus": 307,
+      "title": "Access to this page has been denied",
+      "nameMatch": false,
+      "priceOnFile": 32.99,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "vvQZ",
+      "brand": "Vineyard Vines",
+      "name": "Saltwater 1/4 Zip",
+      "url": "https://www.zappos.com/p/vineyard-vines-kids-saltwater-1-4-zip-toddler-little-kid-big-kid-officer-khaki/product/9893777/color/1063338",
+      "finalUrl": "https://www.zappos.com/p/vineyard-vines-saltwater-1-4-zip-toddler-little-kid-big-kid-officer-khaki/product/9893777/color/1063338",
+      "httpStatus": 200,
+      "title": "Boy's Vineyard Vines Saltwater 1/4 Zip (Toddler/Little Kid/Big Kid) | Zappos.com",
+      "nameMatch": true,
+      "priceOnFile": 78,
+      "pricesFound": [
+        30.38,
+        35,
+        36.75,
+        48.65,
+        49.99,
+        52,
+        52.5,
+        59.5,
+        69.5,
+        75,
+        78
+      ],
+      "priceSeen": 78,
+      "colorsOnPage": [
+        "Officer Khaki"
+      ],
+      "colorsMissing": [],
+      "status": "ok",
+      "notes": []
+    },
+    {
+      "id": "vvPolo",
+      "brand": "Vineyard Vines",
+      "name": "Solid Sankaty Polo",
+      "url": "https://www.zappos.com/p/vineyard-vines-kids-solid-sankaty-polo-toddler-little-kids-big-kids-blue-depth/product/10086391/color/233747",
+      "finalUrl": "https://www.zappos.com/p/vineyard-vines-solid-sankaty-polo-toddler-little-kids-big-kids-blue-depth/product/10086391/color/233747",
+      "httpStatus": 200,
+      "title": "Boy's Vineyard Vines Solid Sankaty Polo(Toddler/Little Kids/Big Kids) | Zappos.com",
+      "nameMatch": true,
+      "priceOnFile": 36.75,
+      "pricesFound": [
+        17.5,
+        24,
+        35,
+        36.75,
+        36.78,
+        45,
+        49.5,
+        52,
+        52.5,
+        69.5
+      ],
+      "priceSeen": 36.75,
+      "colorsOnPage": [
+        "Blue Depth"
+      ],
+      "colorsMissing": [],
+      "status": "ok",
+      "notes": []
+    },
+    {
+      "id": "tnfGlacier",
+      "brand": "The North Face",
+      "name": "Glacier Full Zip Hoodie",
+      "url": "https://www.zappos.com/p/the-north-face-kids-glacier-full-zip-hoodie-little-kid-big-kid-tnf-black/product/10013560/color/259985",
+      "finalUrl": "https://www.zappos.com/p/the-north-face-glacier-full-zip-hoodie-little-kid-big-kid-tnf-black/product/10013560/color/259985",
+      "httpStatus": 200,
+      "title": "Kids The North Face Glacier Full Zip Hoodie (Little Kid/Big Kid) | Zappos.com",
+      "nameMatch": true,
+      "priceOnFile": 65,
+      "pricesFound": [
+        24,
+        27,
+        27.99,
+        30,
+        31.5,
+        32.5,
+        33.6,
+        35,
+        41.08,
+        44.97,
+        45,
+        45.5,
+        55,
+        59.95,
+        65,
+        75,
+        90,
+        150
+      ],
+      "priceSeen": 55,
+      "colorsOnPage": [
+        "TNF Black"
+      ],
+      "colorsMissing": [],
+      "status": "ok",
+      "notes": []
+    },
+    {
+      "id": "tnfEvo",
+      "brand": "The North Face",
+      "name": "Evolution EMB Pullover Hoodie",
+      "url": "https://www.zappos.com/p/the-north-face-kids-evolution-emb-pullover-hoodie-little-kid-big-kid-tnf-black/product/10013555/color/259985",
+      "finalUrl": "https://www.zappos.com/p/the-north-face-evolution-emb-pullover-hoodie-little-kid-big-kid-tnf-black/product/10013555/color/259985",
+      "httpStatus": 200,
+      "title": "Kids The North Face Evolution EMB Pullover Hoodie (Little Kid/Big Kid) | Zappos.com",
+      "nameMatch": true,
+      "priceOnFile": 45,
+      "pricesFound": [
+        15,
+        28,
+        29.94,
+        30.87,
+        32.85,
+        45,
+        45.5,
+        55,
+        75
+      ],
+      "priceSeen": 45,
+      "colorsOnPage": [
+        "TNF Black"
+      ],
+      "colorsMissing": [],
+      "status": "ok",
+      "notes": [
+        "network never went idle"
+      ]
+    },
+    {
+      "id": "colHood",
+      "brand": "Columbia",
+      "name": "Steens II Fleece Hoodie",
+      "url": "https://www.zappos.com/p/columbia-kids-steens-ii-fleece-hoodie-little-kids-big-kids-collegiate-navy/product/8538554/color/22727",
+      "finalUrl": "https://www.zappos.com/p/columbia-steens-ii-fleece-hoodie-little-kids-big-kids-collegiate-navy/product/8538554/color/22727",
+      "httpStatus": 200,
+      "title": "Boy's Columbia Steens™ II Fleece Hoodie (Little Kids/Big Kids) | Zappos.com",
+      "nameMatch": true,
+      "priceOnFile": 35,
+      "pricesFound": [
+        24,
+        25,
+        27,
+        27.99,
+        28,
+        30,
+        33.6,
+        35,
+        41.08,
+        44.97,
+        55,
+        59.95,
+        75,
+        90,
+        150
+      ],
+      "priceSeen": 27,
+      "colorsOnPage": [
+        "Collegiate Navy"
+      ],
+      "colorsMissing": [],
+      "status": "ok",
+      "notes": []
+    },
+    {
+      "id": "lacCrew",
+      "brand": "Lacoste",
+      "name": "Core Fleece Crew",
+      "url": "https://www.zappos.com/p/lacoste-kids-core-fleece-crew-big-kid-marine/product/10087716/color/2043",
+      "finalUrl": "https://www.zappos.com/p/lacoste-core-fleece-crew-big-kid-marine/product/10087716/color/2043",
+      "httpStatus": 200,
+      "title": "Boy's Lacoste Core Fleece Crew (Big Kid) | Zappos.com",
+      "nameMatch": true,
+      "priceOnFile": 54,
+      "pricesFound": [
+        15,
+        32.85,
+        35.38,
+        40,
+        45.5,
+        50,
+        54,
+        55,
+        60,
+        90
+      ],
+      "priceSeen": 90,
+      "colorsOnPage": [
+        "Marine"
+      ],
+      "colorsMissing": [],
+      "status": "ok",
+      "notes": []
+    },
+    {
+      "id": "lacZip",
+      "brand": "Lacoste",
+      "name": "Core Fleece Full Zip Hoodie",
+      "url": "https://www.zappos.com/p/lacoste-kids-lacoste-core-fleece-full-zip-hoodie-big-kid-argent-chine-heather/product/10091922/color/1126846",
+      "finalUrl": "https://www.zappos.com/p/lacoste-lacoste-core-fleece-full-zip-hoodie-big-kid-argent-chine-heather/product/10091922/color/1126846",
+      "httpStatus": 200,
+      "title": "Boy's Lacoste Lacoste Core Fleece Full Zip Hoodie (Big Kid) | Zappos.com",
+      "nameMatch": true,
+      "priceOnFile": 85,
+      "pricesFound": [
+        15,
+        32.85,
+        45.5,
+        55,
+        85,
+        90
+      ],
+      "priceSeen": 90,
+      "colorsOnPage": [
+        "Argent Chine Heather"
+      ],
+      "colorsMissing": [],
+      "status": "ok",
+      "notes": []
+    },
+    {
+      "id": "anfFlannel",
+      "brand": "Abercrombie Kids",
+      "name": "Flannel Shirt",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/long-sleeve-denim-button-up-shirt-63490328",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/long-sleeve-denim-button-up-shirt-63490328",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 38.2,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "anfDenimJkt",
+      "brand": "Abercrombie Kids",
+      "name": "Hooded Denim Jacket",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/hooded-denim-jacket-63751885",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/hooded-denim-jacket-63751885",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 76.45,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "anfPuffer",
+      "brand": "Abercrombie Kids",
+      "name": "Hooded Faux Fur-Lined Puffer",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/hooded-faux-fur-lined-puffer-jacket-63490396",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/hooded-faux-fur-lined-puffer-jacket-63490396",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 59.97,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "anfLeather",
+      "brand": "Abercrombie Kids",
+      "name": "Sherpa-Lined Vegan Leather Jacket",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/faux-sherpa-lined-vegan-leather-jacket-63892845",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/faux-sherpa-lined-vegan-leather-jacket-63892845",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 67.95,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "nikeTech",
+      "brand": "Nike",
+      "name": "Tech Fleece Big Kids’ Full-Zip Hoodie",
+      "url": "https://www.nike.com/t/sportswear-tech-fleece-big-kids-full-zip-hoodie-VJKxnr/HV5867-010",
+      "finalUrl": "https://www.nike.com/t/sportswear-tech-fleece-big-kids-full-zip-hoodie-VJKxnr/HV5867-010",
+      "httpStatus": 200,
+      "title": "Nike Sportswear Tech Fleece Big Kids' Full-Zip Hoodie. Nike.com",
+      "nameMatch": true,
+      "priceOnFile": 105,
+      "pricesFound": [
+        105
+      ],
+      "priceSeen": 105,
+      "colorsOnPage": [
+        "Black"
+      ],
+      "colorsMissing": [
+        "Dark Grey Heather",
+        "Dusty Olive"
+      ],
+      "status": "ok",
+      "notes": [
+        "network never went idle",
+        "Color names not seen on the page: Dark Grey Heather, Dusty Olive."
+      ]
+    },
+    {
+      "id": "nikeWind",
+      "brand": "Nike",
+      "name": "Windrunner Big Kids’ Hooded Jacket",
+      "url": "https://www.nike.com/t/sportswear-windrunner-big-kids-hooded-repel-jacket-fUNjyLas/IF2821-481",
+      "finalUrl": "https://www.nike.com/t/sportswear-windrunner-big-kids-hooded-repel-jacket-fUNjyLas/IF2821-481",
+      "httpStatus": 200,
+      "title": "Nike Sportswear Windrunner Big Kids' Hooded Repel Jacket. Nike.com",
+      "nameMatch": true,
+      "priceOnFile": 44.97,
+      "pricesFound": [
+        44.97
+      ],
+      "priceSeen": 44.97,
+      "colorsOnPage": [
+        "Black/Black/White"
+      ],
+      "colorsMissing": [
+        "Smoke Grey/Black/White",
+        "Camo Green/Black Spruce"
+      ],
+      "status": "ok",
+      "notes": [
+        "Color names not seen on the page: Smoke Grey/Black/White, Camo Green/Black Spruce."
+      ]
+    },
+    {
+      "id": "nikeGolfPolo",
+      "brand": "Nike",
+      "name": "Dri-FIT Victory Big Kids’ Golf Polo",
+      "url": "https://www.nike.com/t/dri-fit-victory-big-kids-boys-golf-polo-qNpZlL/DN1970-100",
+      "finalUrl": "https://www.nike.com/t/dri-fit-victory-big-kids-boys-golf-polo-qNpZlL/DN1970-100",
+      "httpStatus": 200,
+      "title": "Nike Dri-FIT Victory Big Kids' (Boys') Golf Polo. Nike.com",
+      "nameMatch": true,
+      "priceOnFile": 30,
+      "pricesFound": [
+        30
+      ],
+      "priceSeen": 30,
+      "colorsOnPage": [
+        "White/Black",
+        "Black/White"
+      ],
+      "colorsMissing": [],
+      "status": "ok",
+      "notes": [
+        "network never went idle"
+      ]
+    },
+    {
+      "id": "anfSweats",
+      "brand": "Abercrombie Kids",
+      "name": "Essential Icon Baggy Open-Hem Sweatpants",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/essential-icon-baggy-open-hem-sweatpants-60671819",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/essential-icon-baggy-open-hem-sweatpants-60671819",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 33.95,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "anfBaggy",
+      "brand": "Abercrombie Kids",
+      "name": "Baggy Jean",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/baggy-jean-63752915",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/baggy-jean-63752915",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 29.97,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "anfUltra",
+      "brand": "Abercrombie Kids",
+      "name": "Ultra Baggy Jean",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/ultra-baggy-jean-63616846",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/ultra-baggy-jean-63616846",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 42.45,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "anfTwill",
+      "brand": "Abercrombie Kids",
+      "name": "Twill Baggy Pull-On Pant",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/twill-baggy-pull-on-pant-63784320",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/twill-baggy-pull-on-pant-63784320",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 35.97,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "anfChino",
+      "brand": "Abercrombie Kids",
+      "name": "Straight Twill Chinos",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/straight-twill-chinos-60264409",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/straight-twill-chinos-60264409",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 29.97,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "anfGolf",
+      "brand": "Abercrombie Kids",
+      "name": "Pull-On Performance Chino",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/pull-on-performance-chino-63893946",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/pull-on-performance-chino-63893946",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 46.7,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "anfJogger",
+      "brand": "Abercrombie Kids",
+      "name": "Essential Icon Joggers",
+      "url": "https://www.abercrombie.com/shop/us/kids/p/essential-icon-joggers-54779832",
+      "finalUrl": "https://www.abercrombie.com/shop/us/kids/p/essential-icon-joggers-54779832",
+      "httpStatus": 200,
+      "title": "Client Challenge",
+      "nameMatch": false,
+      "priceOnFile": 33.95,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "nikeLoose",
+      "brand": "Nike",
+      "name": "Club Fleece Big Kids’ Loose Pants",
+      "url": "https://www.nike.com/t/sportswear-club-fleece-big-kids-loose-pants-62DPZ9Za/IQ6116-410",
+      "finalUrl": "https://www.nike.com/t/sportswear-club-fleece-big-kids-loose-pants-62DPZ9Za/IQ6116-410",
+      "httpStatus": 200,
+      "title": "Nike Sportswear Club Fleece Big Kids' Loose Pants. Nike.com",
+      "nameMatch": true,
+      "priceOnFile": 50,
+      "pricesFound": [
+        50
+      ],
+      "priceSeen": 50,
+      "colorsOnPage": [
+        "Midnight Navy"
+      ],
+      "colorsMissing": [
+        "Black",
+        "Cave Stone",
+        "Dark Grey Heather",
+        "Linen"
+      ],
+      "status": "ok",
+      "notes": [
+        "Color names not seen on the page: Black, Cave Stone, Dark Grey Heather, Linen."
+      ]
+    },
+    {
+      "id": "nikeCargo",
+      "brand": "Nike",
+      "name": "Club Big Kids’ Woven Cargo Pants",
+      "url": "https://www.nike.com/t/sportswear-club-big-kids-woven-cargo-pants-4sY8t9wH/IF2825-486",
+      "finalUrl": "https://www.nike.com/t/sportswear-club-big-kids-woven-cargo-pants-4sY8t9wH/IF2825-486",
+      "httpStatus": 200,
+      "title": "Nike Sportswear Club Big Kids' Woven Cargo Pants. Nike.com",
+      "nameMatch": true,
+      "priceOnFile": 40.97,
+      "pricesFound": [
+        40.97
+      ],
+      "priceSeen": 40.97,
+      "colorsOnPage": [],
+      "colorsMissing": [
+        "Parachute Beige",
+        "Black",
+        "Midnight Navy",
+        "Cave Stone",
+        "Camo Green"
+      ],
+      "status": "ok",
+      "notes": [
+        "Color names not seen on the page: Parachute Beige, Black, Midnight Navy, Cave Stone, Camo Green."
+      ]
+    },
+    {
+      "id": "gapBaggy",
+      "brand": "Gap Kids",
+      "name": "Baggy Jeans",
+      "url": "https://www.gap.com/browse/product.do?pid=912132002",
+      "finalUrl": "https://www.gap.com/browse/product.do?pid=912132002&vid=1#pdp-page-content",
+      "httpStatus": 200,
+      "title": "Kids Baggy Jeans | Gap",
+      "nameMatch": true,
+      "priceOnFile": 44,
+      "pricesFound": [
+        44
+      ],
+      "priceSeen": 44,
+      "colorsOnPage": [
+        "Black Wash"
+      ],
+      "colorsMissing": [],
+      "status": "ok",
+      "notes": [
+        "network never went idle"
+      ]
+    },
+    {
+      "id": "gapCordBrown",
+      "brand": "Gap Kids",
+      "name": "Corduroy ’90s Loose Pants",
+      "url": "https://www.gap.com/browse/product.do?pid=912120012",
+      "finalUrl": "https://www.gap.com/browse/product.do?pid=912120012&vid=1#pdp-page-content",
+      "httpStatus": 200,
+      "title": "Kids Corduroy '90s Loose Pants | Gap",
+      "nameMatch": true,
+      "priceOnFile": 43,
+      "pricesFound": [
+        43
+      ],
+      "priceSeen": 43,
+      "colorsOnPage": [
+        "Terra Brown"
+      ],
+      "colorsMissing": [],
+      "status": "ok",
+      "notes": [
+        "network never went idle"
+      ]
+    },
+    {
+      "id": "gapCordMoon",
+      "brand": "Gap Kids",
+      "name": "Corduroy ’90s Loose Pants",
+      "url": "https://www.gap.com/browse/product.do?pid=912120002",
+      "finalUrl": "https://www.gap.com/browse/product.do?pid=912120002&vid=1#pdp-page-content",
+      "httpStatus": 200,
+      "title": "Kids Corduroy '90s Loose Pants | Gap",
+      "nameMatch": true,
+      "priceOnFile": 43,
+      "pricesFound": [
+        43
+      ],
+      "priceSeen": 43,
+      "colorsOnPage": [
+        "Moonstone"
+      ],
+      "colorsMissing": [],
+      "status": "ok",
+      "notes": [
+        "network never went idle"
+      ]
+    },
+    {
+      "id": "rlCord",
+      "brand": "Ralph Lauren",
+      "name": "Bedford Straight Fit Corduroy Pants",
+      "url": "https://www.zappos.com/p/polo-ralph-lauren-kids-bedford-straight-fit-corduroy-pants-big-kid-jodphur-tan/product/10038156/color/1125958",
+      "finalUrl": "https://www.zappos.com/p/polo-ralph-lauren-bedford-straight-fit-corduroy-pants-big-kid-jodphur-tan/product/10038156/color/1125958",
+      "httpStatus": 200,
+      "title": "Boy's Polo Ralph Lauren Bedford Straight Fit Corduroy Pants (Big Kid) | Zappos.com",
+      "nameMatch": true,
+      "priceOnFile": 45.5,
+      "pricesFound": [
+        24.75,
+        25.6,
+        34.99,
+        38.18,
+        40.35,
+        40.99,
+        41.65,
+        43.01,
+        45.27,
+        45.5,
+        53.55,
+        59.5,
+        65
+      ],
+      "priceSeen": 40.99,
+      "colorsOnPage": [
+        "Jodphur Tan"
+      ],
+      "colorsMissing": [],
+      "status": "ok",
+      "notes": []
+    },
+    {
+      "id": "gapDark",
+      "brand": "Gap Kids",
+      "name": "Baggy Jeans",
+      "url": "https://www.gap.com/browse/product.do?pid=900472",
+      "finalUrl": "https://www.gap.com/browse/product.do?pid=912134002&vid=1#pdp-page-content",
+      "httpStatus": 200,
+      "title": "Kids Baggy Jeans | Gap",
+      "nameMatch": true,
+      "priceOnFile": 19,
+      "pricesFound": [
+        29
+      ],
+      "priceSeen": 29,
+      "colorsOnPage": [
+        "Dark Wash"
+      ],
+      "colorsMissing": [],
+      "status": "price changed",
+      "notes": [
+        "network never went idle",
+        "On file $19; page shows $29."
+      ]
+    },
+    {
+      "id": "adiFire",
+      "brand": "adidas",
+      "name": "Loose Firebird Track Pant",
+      "url": "https://www.adidas.com/us/loose-firebird-pant-sp27/KM7329.html",
+      "finalUrl": "https://www.adidas.com/us/loose-firebird-pant-sp27/KM7329.html",
+      "httpStatus": 403,
+      "title": "adidas",
+      "nameMatch": false,
+      "priceOnFile": 45,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "network never went idle",
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "af1",
+      "brand": "Nike",
+      "name": "Air Force 1 LE Big Kids’",
+      "url": "https://www.nike.com/t/air-force-1-le-big-kids-shoes-3JNSvS/DH2920-111",
+      "finalUrl": "https://www.nike.com/t/air-force-1-le-big-kids-shoes-3JNSvS/DH2920-111",
+      "httpStatus": 200,
+      "title": "Nike Air Force 1 LE Big Kids' Shoes. Nike.com",
+      "nameMatch": true,
+      "priceOnFile": 90,
+      "pricesFound": [
+        90
+      ],
+      "priceSeen": 90,
+      "colorsOnPage": [
+        "White"
+      ],
+      "colorsMissing": [],
+      "status": "ok",
+      "notes": [
+        "network never went idle"
+      ]
+    },
+    {
+      "id": "samba",
+      "brand": "adidas",
+      "name": "Samba OG Kids",
+      "url": "https://www.adidas.com/us/samba-og-shoes-kids/IE3677.html",
+      "finalUrl": "https://www.adidas.com/us/samba-og-shoes-kids/IE3677.html",
+      "httpStatus": 403,
+      "title": "adidas",
+      "nameMatch": false,
+      "priceOnFile": 70,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "nb530",
+      "brand": "New Balance",
+      "name": "530 Big Kid",
+      "url": "https://www.zappos.com/p/new-balance-kids-530-big-kid-light-arctic-grey-nb-103-white/product/9981754/color/1132453",
+      "finalUrl": "https://www.zappos.com/p/new-balance-530-big-kid-light-arctic-grey-nb-103-white/product/9981754/color/1132453",
+      "httpStatus": 200,
+      "title": "Kids New Balance 530 (Big Kid) | Zappos.com",
+      "nameMatch": true,
+      "priceOnFile": 50.99,
+      "pricesFound": [
+        34.99,
+        41.24,
+        45.44,
+        46.74,
+        50.05,
+        53.26,
+        55.85,
+        57.99,
+        59.99,
+        63.15,
+        67.49,
+        84.99,
+        110
+      ],
+      "priceSeen": null,
+      "colorsOnPage": [
+        "Light Arctic Grey/White"
+      ],
+      "colorsMissing": [],
+      "status": "price changed",
+      "notes": [
+        "On file $50.99; page shows $34.99, $41.24, $45.44, $46.74, $50.05, $53.26, $55.85, $57.99, $59.99, $63.15, $67.49, $84.99, $110."
+      ]
+    },
+    {
+      "id": "fj",
+      "brand": "FootJoy",
+      "name": "Traditions Junior Golf Shoe",
+      "url": "https://www.footjoy.com/junior/traditions-junior/006JUN.html",
+      "finalUrl": "https://www.footjoy.com/product/junior/traditions-junior/006JUN.html",
+      "httpStatus": 200,
+      "title": "Traditions Junior | FootJoy",
+      "nameMatch": true,
+      "priceOnFile": 85,
+      "pricesFound": [
+        85
+      ],
+      "priceSeen": 85,
+      "colorsOnPage": [
+        "White"
+      ],
+      "colorsMissing": [],
+      "status": "ok",
+      "notes": [
+        "network never went idle"
+      ]
+    },
+    {
+      "id": "jester",
+      "brand": "The North Face",
+      "name": "Jester Backpack",
+      "url": "https://www.thenorthface.com/en-us/bags-and-gear/backpacks/daypacks-c224454/jester-backpack-pNF0A3VXF",
+      "finalUrl": "https://www.thenorthface.com/en-us/bags-and-gear/backpacks/daypacks-c224454/jester-backpack-pNF0A3VXF",
+      "httpStatus": 403,
+      "title": "Access to this page has been denied",
+      "nameMatch": false,
+      "priceOnFile": 90,
+      "pricesFound": [],
+      "priceSeen": null,
+      "colorsOnPage": [],
+      "colorsMissing": [],
+      "status": "blocked",
+      "notes": [
+        "network never went idle",
+        "Retailer blocked the automated browser. Open the link by hand to verify."
+      ]
+    },
+    {
+      "id": "socks",
+      "brand": "Nike",
+      "name": "Everyday Cushioned Crew Socks (6 pairs)",
+      "url": "https://www.nike.com/t/everyday-cushioned-training-crew-socks-6-pairs-dtmKC5/SX7666-100",
+      "finalUrl": "https://www.nike.com/t/everyday-cushioned-training-crew-socks-6-pairs-dtmKC5/SX7666-100",
+      "httpStatus": 200,
+      "title": "Nike Everyday Cushioned Training Crew Socks (6 Pairs). Nike.com",
+      "nameMatch": true,
+      "priceOnFile": 26,
+      "pricesFound": [
+        26
+      ],
+      "priceSeen": 26,
+      "colorsOnPage": [
+        "White/Black"
+      ],
+      "colorsMissing": [],
+      "status": "ok",
+      "notes": []
+    },
+    {
+      "id": "cap",
+      "brand": "Nike",
+      "name": "Club Kids’ Unstructured Futura Wash Cap",
+      "url": "https://www.nike.com/t/club-kids-unstructured-futura-wash-cap-pPvb8C/FB5063-494",
+      "finalUrl": "https://www.nike.com/t/club-kids-unstructured-futura-wash-cap-pPvb8C/FB5063-494",
+      "httpStatus": 200,
+      "title": "Nike Club Kids' Unstructured Futura Wash Cap. Nike.com",
+      "nameMatch": true,
+      "priceOnFile": 13.97,
+      "pricesFound": [
+        13.97
+      ],
+      "priceSeen": 13.97,
+      "colorsOnPage": [
+        "Ashen Slate/Midnight Navy"
+      ],
+      "colorsMissing": [
+        "Black/White",
+        "Ghost/White",
+        "Moon Particle/Cave Stone"
+      ],
+      "status": "ok",
+      "notes": [
+        "Color names not seen on the page: Black/White, Ghost/White, Moon Particle/Cave Stone."
+      ]
+    },
+    {
+      "id": "titBeanie",
+      "brand": "Titleist",
+      "name": "Charleston Cuff Knit Beanie",
+      "url": "https://www.titleist.com/product/charleston-cuff-knit/TH25WCCKN-10.html",
+      "finalUrl": "https://www.titleist.com/product/charleston-cuff-knit/TH25WCCKN-10.html",
+      "httpStatus": 200,
+      "title": "Titleist Charleston Cuff Knit | Winter Golf Beanie",
+      "nameMatch": true,
+      "priceOnFile": 35,
+      "pricesFound": [
+        5,
+        35
+      ],
+      "priceSeen": 35,
+      "colorsOnPage": [
+        "White/Black",
+        "Black/White"
+      ],
+      "colorsMissing": [
+        "Washed Indigo/White",
+        "Barnwood/White"
+      ],
+      "status": "ok",
+      "notes": [
+        "network never went idle",
+        "Color names not seen on the page: Washed Indigo/White, Barnwood/White."
+      ]
+    },
+    {
+      "id": "beanie",
+      "brand": "Nike",
+      "name": "Big Kids’ Swoosh Repeat Beanie + Gloves Set",
+      "url": "https://www.nike.com/t/big-kids-swoosh-repeat-2-piece-beanie-set-j1M18D/9A2988-023",
+      "finalUrl": "https://www.nike.com/t/big-kids-swoosh-repeat-2-piece-beanie-set-j1M18D/9A2988-023",
+      "httpStatus": 200,
+      "title": "Nike Big Kids' Swoosh Repeat 2-Piece Beanie Set. Nike.com",
+      "nameMatch": true,
+      "priceOnFile": 18.97,
+      "pricesFound": [
+        18.97
+      ],
+      "priceSeen": 18.97,
+      "colorsOnPage": [
+        "Black"
+      ],
+      "colorsMissing": [],
+      "status": "ok",
+      "notes": [
+        "network never went idle"
+      ]
+    }
+  ]
+}

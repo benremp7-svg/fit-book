@@ -1,0 +1,225 @@
+{
+  "checkedAt": "2026-12-07",
+  "pieces": {
+    "anfHood": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "anfCrew": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "anfLogoQZ": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "anfKnitQZ": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "anfRugby": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "anfTee": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "anfLS": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "anfWaffle": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "anfSweater": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "anfHenley": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "anfZip": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "anfSherpa": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "anfPolo": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "nikeCrew": {
+      "status": "redirected",
+      "priceSeen": null
+    },
+    "nikeTee": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "rlRugby": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "rlPolo": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "vvQZ": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "vvPolo": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "tnfGlacier": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "tnfEvo": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "colHood": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "lacCrew": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "lacZip": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "anfFlannel": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "anfDenimJkt": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "anfPuffer": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "anfLeather": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "nikeTech": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "nikeWind": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "nikeGolfPolo": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "anfSweats": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "anfBaggy": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "anfUltra": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "anfTwill": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "anfChino": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "anfGolf": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "anfJogger": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "nikeLoose": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "nikeCargo": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "gapBaggy": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "gapCordBrown": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "gapCordMoon": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "rlCord": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "gapDark": {
+      "status": "redirected",
+      "priceSeen": null
+    },
+    "adiFire": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "af1": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "samba": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "nb530": {
+      "status": "price changed",
+      "priceSeen": null
+    },
+    "fj": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "jester": {
+      "status": "blocked",
+      "priceSeen": null
+    },
+    "socks": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "cap": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "titBeanie": {
+      "status": "ok",
+      "priceSeen": null
+    },
+    "beanie": {
+      "status": "ok",
+      "priceSeen": null
+    }
+  }
+}

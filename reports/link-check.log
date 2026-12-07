@@ -1,0 +1,58 @@
+ 1/55 ok            anfHood       $38.2 $44.95
+ 2/55 blocked       anfCrew       
+ 3/55 blocked       anfLogoQZ     
+ 4/55 blocked       anfKnitQZ     
+ 5/55 blocked       anfRugby      
+ 6/55 blocked       anfTee        
+ 7/55 blocked       anfLS         
+ 8/55 blocked       anfWaffle     
+ 9/55 blocked       anfSweater    
+10/55 blocked       anfHenley     
+11/55 blocked       anfZip        
+12/55 blocked       anfSherpa     
+13/55 blocked       anfPolo       
+14/55 redirected    nikeCrew      $40
+15/55 ok            nikeTee       $12.97
+16/55 ok            rlRugby       
+17/55 ok            rlPolo        
+18/55 ok            vvQZ          $30.38 $35 $36.75 $48.65 $49.99 $52 $52.5 $59.5 $69.5 $75 $78
+19/55 ok            vvPolo        $17.5 $24 $35 $36.75 $36.78 $45 $49.5 $52 $52.5 $69.5
+20/55 ok            tnfGlacier    $24 $27 $27.99 $30 $31.5 $32.5 $33.6 $35 $41.08 $44.97 $45 $45.5 $55 $59.95 $65 $75 $90 $150
+21/55 ok            tnfEvo        $15 $28 $29.94 $30.87 $32.85 $45 $45.5 $55 $75
+22/55 ok            colHood       $24 $25 $27 $27.99 $28 $30 $33.6 $35 $41.08 $44.97 $55 $59.95 $75 $90 $150
+23/55 ok            lacCrew       $15 $32.85 $35.38 $40 $45.5 $50 $54 $55 $60 $90
+24/55 ok            lacZip        $15 $32.85 $45.5 $55 $85 $90
+25/55 blocked       anfFlannel    
+26/55 blocked       anfDenimJkt   
+27/55 blocked       anfPuffer     
+28/55 blocked       anfLeather    
+29/55 ok            nikeTech      $105
+30/55 ok            nikeWind      $44.97
+31/55 ok            nikeGolfPolo  $30
+32/55 blocked       anfSweats     
+33/55 blocked       anfBaggy      
+34/55 blocked       anfUltra      
+35/55 blocked       anfTwill      
+36/55 blocked       anfChino      
+37/55 blocked       anfGolf       
+38/55 blocked       anfJogger     
+39/55 ok            nikeLoose     $50
+40/55 ok            nikeCargo     $40.97
+41/55 ok            gapBaggy      $44
+42/55 ok            gapCordBrown  $43
+43/55 ok            gapCordMoon   $43
+44/55 ok            rlCord        $24.75 $25.6 $34.99 $38.18 $40.35 $40.99 $41.65 $43.01 $45.27 $45.5 $53.55 $59.5 $65
+45/55 price changed gapDark       $29
+46/55 blocked       adiFire       
+47/55 ok            af1           $90
+48/55 blocked       samba         
+49/55 price changed nb530         $34.99 $41.24 $45.44 $46.74 $50.05 $53.26 $55.85 $57.99 $59.99 $63.15 $67.49 $84.99 $110
+50/55 ok            fj            $85
+51/55 blocked       jester        
+52/55 ok            socks         $26
+53/55 ok            cap           $13.97
+54/55 ok            titBeanie     $5 $35
+55/55 ok            beanie        $18.97
+
+ok: 26 · redirected: 1 · price changed: 2 · not found: 0 · blocked: 26 · error: 0
+Wrote reports/link-report.md and reports/link-report.json. No data was changed.
