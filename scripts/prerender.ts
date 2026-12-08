@@ -3,7 +3,9 @@
 // 404.html fallback for GitHub Pages / Netlify.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { book, money, outfitTotal, pieceById, slotsOf, vibeById } from '../src/data';
+import { book, brands, money, outfitTotal, pieceById, slotsOf, variantCount, vibeById } from '../src/data';
+
+const O = book.outfits.length, P = book.pieces.length;
 
 const dist = join(import.meta.dirname, '..', 'dist');
 const shell = readFileSync(join(dist, 'index.html'), 'utf8');
@@ -36,11 +38,11 @@ function page(path: string, title: string, description: string) {
   writeFileSync(join(dir, 'index.html'), html);
 }
 
-page('/', 'The Fit Book', '110 outfits and 55 pieces, picked for 4′8″ with room to grow. Every piece has a price and a direct shop link.');
-page('/outfits', 'Outfits · The Fit Book', '110 outfits with every piece, price and shop link.');
-page('/closet', 'Closet · The Fit Book', 'All 55 pieces, with how many outfits each one shows up in.');
+page('/', 'The Fit Book', `${O} outfits, ${variantCount} variants and ${P} pieces from ${brands.length} brands, picked for 4′8″ with room to grow. Every piece has a price and a direct shop link.`);
+page('/outfits', 'Outfits · The Fit Book', `${O} outfits and ${variantCount} variants with every piece, price and shop link.`);
+page('/closet', 'Closet · The Fit Book', `All ${P} pieces from ${brands.length} brands, with how many outfits each one shows up in.`);
 page('/sizes', 'Sizes · The Fit Book', 'Size guide for about 4′8″ (142 cm) with room to grow.');
-page('/saved', 'Saved · The Fit Book', 'Saved outfits and a shopping checklist.');
+page('/saved', 'Saved · The Fit Book', 'Saved looks and a shopping checklist.');
 for (const o of book.outfits) {
   const desc = `${vibeById[o.vibe].label}. ${slotsOf(o).map((s) => `${s.color} ${pieceById[s.piece].name}`).join(', ')}. Total ${money(outfitTotal(o))}.`;
   page(`/outfits/${o.number}`, `No. ${o.number} ${o.name} · The Fit Book`, desc);

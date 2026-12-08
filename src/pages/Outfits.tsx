@@ -1,12 +1,12 @@
 import { startTransition, useEffect, useMemo, useState } from 'react';
 import { Link, useLocation, useSearchParams } from 'react-router-dom';
 import {
-  chapters, maxTotal, minTotal, money, outfitTotal, outfits, pieceById, searchText, shoeFilters, slotsOf, vibes,
+  chapters, lookKey, maxTotal, minTotal, money, outfitTotal, outfits, pieceById, searchText, shoeFilters, slotsOf, variantCount, vibes,
 } from '../data';
 import type { Outfit } from '../data/types';
 import { OutfitCard } from '../components/bits';
 import { CloseIcon, FilterIcon } from '../components/Icons';
-import { savedStore } from '../lib/store';
+import { ownedStore, savedStore } from '../lib/store';
 import { useMeta } from '../lib/useMeta';
 import { useReady } from '../lib/useReady';
 import { useInView } from '../lib/useInView';
@@ -67,9 +67,12 @@ function Sentinel({ onNear }: { onNear: () => void }) {
 }
 
 export function Outfits() {
-  useMeta('Outfits', '110 outfits with every piece, price and shop link.');
+  useMeta('Outfits', `${outfits.length} outfits and ${variantCount} variants with every piece, price and shop link.`);
   const [params, setParams] = useSearchParams();
   const saved = savedStore.use();
+  const owned = ownedStore.use();
+  const isSaved = (o: Outfit) => saved.some((k) => k === lookKey(o.number) || k.startsWith(`${o.number}:`));
+  const usesOwned = (o: Outfit) => slotsOf(o).some((s) => owned.includes(s.piece));
   const [moreOpen, setMoreOpen] = useState(false);
   const { hash } = useLocation();
   // Chapter links (/outfits#denim) render every chapter so the jump lands exactly.
@@ -95,7 +98,8 @@ export function Outfits() {
 
   const viewChips = [
     { id: 'all', label: 'All', count: outfits.length },
-    { id: 'saved', label: 'Saved', count: saved.length },
+    { id: 'saved', label: 'Saved', count: outfits.filter(isSaved).length },
+    { id: 'own', label: 'Uses what I own', count: outfits.filter(usesOwned).length },
     { id: 'pins', label: 'From your pins', count: outfits.filter((o) => o.pinNote).length },
     { id: 'wish', label: 'Wishlist pieces', count: outfits.filter(isWish).length },
     ...vibes.map((v) => ({ id: v.id, label: v.label, count: outfits.filter((o) => o.vibe === v.id).length })),
@@ -104,7 +108,8 @@ export function Outfits() {
   const filtered = useMemo(() => {
     const words = q.toLowerCase().split(/\s+/).filter(Boolean);
     const list = outfits.filter((o) => {
-      if (view === 'saved' && !saved.includes(o.number)) return false;
+      if (view === 'saved' && !isSaved(o)) return false;
+      if (view === 'own' && !usesOwned(o)) return false;
       if (view === 'pins' && !o.pinNote) return false;
       if (view === 'wish' && !isWish(o)) return false;
       if (vibes.some((v) => v.id === view) && o.vibe !== view) return false;
@@ -117,7 +122,7 @@ export function Outfits() {
     if (sort === 'low') list.sort((a, b) => outfitTotal(a) - outfitTotal(b));
     if (sort === 'high') list.sort((a, b) => outfitTotal(b) - outfitTotal(a));
     return list;
-  }, [view, q, shoe, piece, max, sort, saved]);
+  }, [view, q, shoe, piece, max, sort, saved, owned]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const grouped = view === 'all' && !q && !shoe && !piece && max >= maxTotal && sort === 'order';
   const extraActive = (shoe ? 1 : 0) + (max < maxTotal ? 1 : 0) + (sort !== 'order' ? 1 : 0);
@@ -188,7 +193,7 @@ export function Outfits() {
               <PagedGrid key={params.toString()} cacheKey={params.toString()} list={filtered} />
             ) : (
               <div className="empty">
-                <p>{view === 'saved' && !saved.length ? 'Nothing saved yet. Tap the star on any outfit to keep it here.' : 'No outfits match. Try fewer filters.'}</p>
+                <p>{view === 'own' ? 'No outfit uses a piece you own yet. Mark pieces with “I own this” on an outfit or in the closet.' : view === 'saved' && !saved.length ? 'Nothing saved yet. Tap the star on any outfit to keep it here.' : 'No outfits match. Try fewer filters.'}</p>
                 <Link to="/outfits" className="btn btn-ghost">Clear filters</Link>
               </div>
             )}

@@ -16,6 +16,9 @@ type Status = 'ok' | 'redirected' | 'price changed' | 'not found' | 'blocked' | 
 
 export interface LinkResult {
   id: string;
+  /** Piece id. `id` is "<piece>@<color>" for a color that has its own page. */
+  piece: string;
+  color: string | null;
   brand: string;
   name: string;
   url: string;
@@ -78,11 +81,24 @@ async function findPrices(page: Page): Promise<{ all: number[]; main: number | n
   });
 }
 
-async function checkOne(page: Page, p: Piece): Promise<LinkResult> {
+interface Target { id: string; p: Piece; color: string | null; url: string; price: number }
+
+/** The piece's main link, plus every color that has its own page and price. */
+function targetsOf(p: Piece): Target[] {
+  const out: Target[] = [{ id: p.id, p, color: null, url: p.url, price: p.price }];
+  for (const [color, info] of Object.entries(p.colorInfo ?? {})) {
+    if (info.url === p.url && info.price === p.price) continue;
+    out.push({ id: `${p.id}@${color}`, p, color, url: info.url, price: info.price });
+  }
+  return out;
+}
+
+async function checkOne(page: Page, t: Target): Promise<LinkResult> {
+  const p = { ...t.p, url: t.url, price: t.price };
   const r: LinkResult = {
-    id: p.id, brand: p.brand, name: p.name, url: p.url, finalUrl: '', httpStatus: null, title: '',
-    nameMatch: false, priceOnFile: p.price, pricesFound: [], priceSeen: null, colorsOnPage: [], colorsMissing: [],
-    status: 'error', notes: [],
+    id: t.id, piece: t.p.id, color: t.color, brand: p.brand, name: p.name + (t.color ? ` (${t.color})` : ''), url: p.url, finalUrl: '',
+    httpStatus: null, title: '', nameMatch: false, priceOnFile: p.price, pricesFound: [], priceSeen: null, colorsOnPage: [],
+    colorsMissing: [], status: 'error', notes: [],
   };
   try {
     const resp = await page.goto(p.url, { waitUntil: 'domcontentloaded', timeout: 45000 });
@@ -115,7 +131,7 @@ async function checkOne(page: Page, p: Piece): Promise<LinkResult> {
     r.priceSeen = all.includes(p.price) ? p.price : all.length === 1 ? all[0] : null;
 
     const lowerBody = body.toLowerCase();
-    for (const c of usedColors(p.id)) {
+    for (const c of t.color ? [t.color] : usedColors(p.id)) {
       const parts = c.toLowerCase().split('/').map((s) => s.trim());
       (lowerBody.includes(c.toLowerCase()) || lowerBody.includes(parts[0]) ? r.colorsOnPage : r.colorsMissing).push(c);
     }
@@ -155,7 +171,8 @@ const partial = retry || only.length > 0;
 const previous: LinkResult[] = partial && existsSync('reports/link-report.json')
   ? JSON.parse(readFileSync('reports/link-report.json', 'utf8')).results : [];
 const retryIds = previous.filter((r) => r.status === 'blocked' || r.status === 'error').map((r) => r.id);
-const targets = book.pieces.filter((p) => (retry ? retryIds.includes(p.id) : !only.length || only.includes(p.id)));
+const targets = book.pieces.flatMap(targetsOf)
+  .filter((t) => (retry ? retryIds.includes(t.id) : !only.length || only.includes(t.p.id) || only.includes(t.id)));
 const browser = await chromium
   .launch({ channel: process.env.PW_CHANNEL ?? 'chrome', headless: !headed })
   .catch(() => chromium.launch({ headless: !headed }));
@@ -164,10 +181,10 @@ const ctx = await browser.newContext({ userAgent: UA, viewport: { width: 1366, h
 await ctx.addInitScript('window.__name = (f) => f;');
 const page = await ctx.newPage();
 const results: LinkResult[] = [];
-for (const [i, p] of targets.entries()) {
-  const r = await checkOne(page, p);
+for (const [i, t] of targets.entries()) {
+  const r = await checkOne(page, t);
   results.push(r);
-  console.log(`${String(i + 1).padStart(2)}/${targets.length} ${r.status.padEnd(13)} ${p.id.padEnd(13)} ${r.pricesFound.length ? r.pricesFound.map((x) => '$' + x).join(' ') : ''}`);
+  console.log(`${String(i + 1).padStart(2)}/${targets.length} ${r.status.padEnd(13)} ${t.id.padEnd(13)} ${r.pricesFound.length ? r.pricesFound.map((x) => '$' + x).join(' ') : ''}`);
   await sleep((headed ? 2500 : 1000) + Math.random() * 1500);
 }
 await browser.close();
@@ -175,11 +192,18 @@ if (partial) {
   // Merge: keep earlier results for pieces we didn't re-check.
   const byId = new Map(previous.map((r) => [r.id, r]));
   for (const r of results) byId.set(r.id, r);
-  results.splice(0, results.length, ...book.pieces.map((p) => byId.get(p.id)!).filter(Boolean));
+  results.splice(0, results.length, ...book.pieces.flatMap(targetsOf).map((t) => byId.get(t.id)!).filter(Boolean));
 }
 
 const today = new Date().toISOString().slice(0, 10);
 mkdirSync('reports', { recursive: true });
+// When each price on file was last confirmed: today if the page matched, else keep the earlier date.
+const statusFile = 'src/data/link-status.json';
+const oldStatus: Record<string, { pricedOn?: string }> = existsSync(statusFile)
+  ? JSON.parse(readFileSync(statusFile, 'utf8')).pieces : {};
+const pieceOf = new Map(book.pieces.map((p) => [p.id, p]));
+const pricedOn = (r: LinkResult) =>
+  r.status === 'ok' || r.status === 'redirected' ? today : oldStatus[r.id]?.pricedOn ?? pieceOf.get(r.piece)?.checkedOn ?? book.checkedOn;
 // Verification status shown on the site. Prices are NOT touched here: they
 // change only through apply-prices, after you approve them.
 writeFileSync(
@@ -188,7 +212,7 @@ writeFileSync(
     {
       checkedAt: today,
       pieces: Object.fromEntries(
-        results.map((r) => [r.id, { status: r.status, priceSeen: r.status === 'price changed' ? r.priceSeen : null }]),
+        results.filter((r) => !r.color).map((r) => [r.id, { status: r.status, priceSeen: r.status === 'price changed' ? r.priceSeen : null, pricedOn: pricedOn(r) }]),
       ),
     },
     null,

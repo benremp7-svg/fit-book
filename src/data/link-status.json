@@ -1,225 +1,500 @@
 {
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-08",
   "pieces": {
     "anfHood": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "anfCrew": {
-      "status": "ok",
-      "priceSeen": null
+      "status": "blocked",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
     },
     "anfLogoQZ": {
       "status": "blocked",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-05"
     },
     "anfKnitQZ": {
-      "status": "blocked",
-      "priceSeen": null
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
     },
     "anfRugby": {
       "status": "blocked",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-05"
     },
     "anfTee": {
       "status": "blocked",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-05"
     },
     "anfLS": {
       "status": "blocked",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-05"
     },
     "anfWaffle": {
-      "status": "blocked",
-      "priceSeen": null
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
     },
     "anfSweater": {
-      "status": "blocked",
-      "priceSeen": null
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
     },
     "anfHenley": {
-      "status": "blocked",
-      "priceSeen": null
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
     },
     "anfZip": {
-      "status": "blocked",
-      "priceSeen": null
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
     },
     "anfSherpa": {
       "status": "blocked",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-05"
     },
     "anfPolo": {
-      "status": "blocked",
-      "priceSeen": null
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
     },
     "nikeCrew": {
       "status": "redirected",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "nikeTee": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "rlRugby": {
       "status": "blocked",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-05"
     },
     "rlPolo": {
       "status": "blocked",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-05"
     },
     "vvQZ": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "vvPolo": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "tnfGlacier": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "tnfEvo": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "colHood": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "lacCrew": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "lacZip": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "anfFlannel": {
-      "status": "blocked",
-      "priceSeen": null
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
     },
     "anfDenimJkt": {
-      "status": "blocked",
-      "priceSeen": null
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
     },
     "anfPuffer": {
-      "status": "blocked",
-      "priceSeen": null
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
     },
     "anfLeather": {
-      "status": "blocked",
-      "priceSeen": null
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
     },
     "nikeTech": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "nikeWind": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "nikeGolfPolo": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "anfSweats": {
       "status": "blocked",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-05"
     },
     "anfBaggy": {
-      "status": "blocked",
-      "priceSeen": null
-    },
-    "anfUltra": {
-      "status": "blocked",
-      "priceSeen": null
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
     },
     "anfTwill": {
-      "status": "blocked",
-      "priceSeen": null
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
     },
     "anfChino": {
-      "status": "blocked",
-      "priceSeen": null
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
     },
     "anfGolf": {
-      "status": "blocked",
-      "priceSeen": null
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
     },
     "anfJogger": {
       "status": "blocked",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-05"
     },
     "nikeLoose": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "nikeCargo": {
       "status": "ok",
-      "priceSeen": null
-    },
-    "gapBaggy": {
-      "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "gapCordBrown": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "gapCordMoon": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "rlCord": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
     },
     "gapDark": {
       "status": "redirected",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "adiFire": {
       "status": "blocked",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-05"
     },
     "af1": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "samba": {
       "status": "blocked",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-05"
     },
     "nb530": {
-      "status": "price changed",
-      "priceSeen": null
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
     },
     "fj": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "jester": {
       "status": "blocked",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-05"
     },
     "socks": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "cap": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "titBeanie": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     },
     "beanie": {
       "status": "ok",
-      "priceSeen": null
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "anfBaggyChino": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "vvCord": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "colCypress": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "pumaTricot": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "prlWideFleece": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "uaWoven": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "gapQuickCargo": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "nikeWovenPant": {
+      "status": "price changed",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
+    },
+    "nikeWovenJogger": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "colTechTrail": {
+      "status": "price changed",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
+    },
+    "colSilverRidge": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "vvOTG": {
+      "status": "price changed",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
+    },
+    "vvBreaker": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "prlChinoCargo": {
+      "status": "price changed",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
+    },
+    "prlFleeceCargo": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "prlFleeceJogger": {
+      "status": "price changed",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
+    },
+    "tnfPerfJogger": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "adiTiro": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "adiLoose": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "lacCargoFleece": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "lacTwill": {
+      "status": "price changed",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
+    },
+    "anfLooseCargo": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "anfFleeceJogger": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "pumaFlex": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "uaIconKnit": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "uaBrawler": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "prlPoloSweater": {
+      "status": "price changed",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
+    },
+    "prlOxford": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "prlGDOxford": {
+      "status": "price changed",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
+    },
+    "prlEstateQZ": {
+      "status": "price changed",
+      "priceSeen": null,
+      "pricedOn": "2026-12-07"
+    },
+    "tnfGlacierQZ": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "colGlacial": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "colSnap": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "colVest": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "colPowderVest": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "colWatertight": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "nikeCoach": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "llbField": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "fahertyFairIsle": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "prlBarn": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "gapCordShirt": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "primaryCardigan": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "levisRugby": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "tnfGaiter": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "anfBucket": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
+    },
+    "nikeCrossbody": {
+      "status": "ok",
+      "priceSeen": null,
+      "pricedOn": "2026-12-08"
     }
   }
 }

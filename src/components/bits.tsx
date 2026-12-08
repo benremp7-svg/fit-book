@@ -1,10 +1,13 @@
 import { Link } from 'react-router-dom';
-import { colorOf, money, outfitTotal, pieceById, swatchCss, verifyNote, vibeById } from '../data';
+import {
+  colorOf, lookKey, money, outfitTotal, ownedSummary, pieceById, slotPrice, slotUrl, swatchCss, toBuyTotal, verifyNote,
+  vibeById, warnings,
+} from '../data';
 import type { Outfit, Slot } from '../data/types';
-import { savedStore } from '../lib/store';
+import { ownedStore, savedStore } from '../lib/store';
 import { useInView } from '../lib/useInView';
 import { FlatLay } from './FlatLay';
-import { ArrowUpRight, StarIcon } from './Icons';
+import { ArrowUpRight, CheckIcon, StarIcon } from './Icons';
 
 export function ShopLink({ url, label, big }: { url: string; label: string; big?: boolean }) {
   return (
@@ -15,14 +18,30 @@ export function ShopLink({ url, label, big }: { url: string; label: string; big?
   );
 }
 
-export function SaveButton({ number, withLabel }: { number: number; withLabel?: boolean }) {
-  const saved = savedStore.use().includes(number);
+/** Saves one look: the outfit (v = 0) or one of its variants. */
+export function SaveButton({ number, v = 0, withLabel }: { number: number; v?: number; withLabel?: boolean }) {
+  const key = lookKey(number, v);
+  const saved = savedStore.use().includes(key);
+  const what = v ? `outfit ${number}, variant ${v}` : `outfit ${number}`;
   return (
     <button type="button" className={`btn ${withLabel ? 'btn-ghost' : 'btn-icon'} save${saved ? ' is-on' : ''}`}
-      aria-pressed={saved} aria-label={withLabel ? undefined : saved ? `Unsave outfit ${number}` : `Save outfit ${number}`}
-      onClick={() => savedStore.toggle(number)}>
+      aria-pressed={saved} aria-label={withLabel ? undefined : saved ? `Unsave ${what}` : `Save ${what}`}
+      onClick={() => savedStore.toggle(key)}>
       <StarIcon filled={saved} />
-      {withLabel && <span>{saved ? 'Saved' : 'Save'}</span>}
+      {withLabel && <span>{saved ? 'Saved' : v ? 'Save this variant' : 'Save'}</span>}
+    </button>
+  );
+}
+
+/** "I own this" switch for a piece. Kept on this device only. */
+export function OwnToggle({ pieceId, compact }: { pieceId: string; compact?: boolean }) {
+  const owned = ownedStore.use().includes(pieceId);
+  const p = pieceById[pieceId];
+  return (
+    <button type="button" className={`own${owned ? ' is-on' : ''}${compact ? ' own-compact' : ''}`} aria-pressed={owned}
+      aria-label={compact ? `I own the ${p.brand} ${p.name}` : undefined} onClick={() => ownedStore.toggle(pieceId)}>
+      <span className="own-box" aria-hidden="true"><CheckIcon /></span>
+      <span>{compact ? 'Own' : 'I own this'}</span>
     </button>
   );
 }
@@ -44,25 +63,34 @@ export function Dot({ slot }: { slot: Slot }) {
   return <span className="dot" style={{ background: swatchCss(colorOf(slot)) }} aria-hidden="true" />;
 }
 
-export function PieceRow({ slot, advice }: { slot: Slot; advice?: string }) {
-  const p = pieceById[slot.piece];
+export function Flags({ pieceId }: { pieceId: string }) {
+  const p = pieceById[pieceId];
+  const warn = warnings(pieceId);
+  if (!p.onWishlist && !warn.length) return null;
   return (
-    <li className={`piece${advice ? ' piece-big' : ''}`}>
+    <span className="flags">
+      {p.onWishlist && <span className="flag">On your wishlist</span>}
+      {warn.map((w) => <span key={w} className="flag flag-warn">{w}</span>)}
+    </span>
+  );
+}
+
+export function PieceRow({ slot, advice, owned }: { slot: Slot; advice?: string; owned?: boolean }) {
+  const p = pieceById[slot.piece];
+  const note = verifyNote(p.id);
+  return (
+    <li className={`piece${advice ? ' piece-big' : ''}${owned ? ' is-owned' : ''}`}>
       <Dot slot={slot} />
       <div className="piece-main">
         <span className="piece-brand">{p.brand}</span>
         <span className="piece-name">{p.name}</span>
-        <span className="piece-meta">{slot.color} · {money(p.price)}</span>
-        {(p.onWishlist || p.note) && (
-          <span className="flags">
-            {p.onWishlist && <span className="flag">On your wishlist</span>}
-            {p.note && <span className="flag flag-warn">{p.note[0].toUpperCase() + p.note.slice(1)}</span>}
-          </span>
-        )}
-        {advice && verifyNote(p.id) && <span className="verify">{verifyNote(p.id)}</span>}
+        <span className="piece-meta">{slot.color} · {owned ? 'You own this' : money(slotPrice(slot))}</span>
+        <Flags pieceId={p.id} />
+        {advice && note && <span className="verify">{note}</span>}
         {advice && <span className="piece-advice">{advice}</span>}
+        {advice && <OwnToggle pieceId={p.id} />}
       </div>
-      <ShopLink url={p.url} label={`${p.brand} ${p.name} in ${slot.color}`} big={!!advice} />
+      <ShopLink url={slotUrl(slot)} label={`${p.brand} ${p.name} in ${slot.color}`} big={!!advice} />
     </li>
   );
 }
@@ -78,22 +106,35 @@ export function Tags({ outfit, hideVibe }: { outfit: Outfit; hideVibe?: boolean 
   );
 }
 
-export function OutfitCard({ outfit, index = 0 }: { outfit: Outfit; index?: number }) {
+/** Card for an outfit, or for one variant of it when v > 0 (the look is passed in already applied). */
+export function OutfitCard({ outfit, look = outfit, v = 0, index = 0 }: { outfit: Outfit; look?: Outfit; v?: number; index?: number }) {
   const [ref, seen] = useInView<HTMLElement>('0px');
-  const slots = [outfit.top, outfit.bottom, outfit.shoes, ...outfit.extras];
+  const owned = ownedStore.use();
+  const slots = [look.top, look.bottom, look.shoes, ...(look.layer ? [look.layer] : []), ...look.extras];
+  const href = v ? `/outfits/${outfit.number}?v=${v}` : `/outfits/${outfit.number}`;
+  const own = ownedSummary(look, owned);
+  const n = outfit.variants.length;
   return (
     <article ref={ref} className={`card outfit-card${seen ? ' in' : ''}`} style={{ ['--d' as string]: `${(index % 4) * 40}ms` }}>
-      <Link to={`/outfits/${outfit.number}`} className="board-link" aria-label={`No. ${outfit.number}, ${outfit.name}`}>
-        <Board outfit={outfit} />
+      <Link to={href} className="board-link" aria-label={`No. ${outfit.number}, ${outfit.name}${v ? `, ${outfit.variants[v - 1].label}` : ''}`}>
+        <Board outfit={look} />
       </Link>
       <div className="card-body">
         <div className="card-head">
-          <h3 className="card-title"><Link to={`/outfits/${outfit.number}`}>{outfit.name}</Link></h3>
-          <SaveButton number={outfit.number} />
+          <h3 className="card-title"><Link to={href}>{outfit.name}</Link></h3>
+          <SaveButton number={outfit.number} v={v} />
         </div>
+        {v > 0 && <p className="card-variant">{outfit.variants[v - 1].label}</p>}
         <Tags outfit={outfit} />
-        <ul className="pieces">{slots.map((s, i) => <PieceRow key={i} slot={s} />)}</ul>
-        <div className="total"><span>Total</span><strong>{money(outfitTotal(outfit))}</strong></div>
+        <ul className="pieces">{slots.map((s, i) => <PieceRow key={i} slot={s} owned={owned.includes(s.piece)} />)}</ul>
+        <div className="card-foot">
+          {!v && n > 0 && <Link to={`${href}?v=1`} className="variants-link">{n} variants</Link>}
+          {own.have > 0 && <span className="owned-note">You own {own.have} of {own.of}</span>}
+        </div>
+        <div className="total">
+          <span>{own.have ? 'Left to buy' : 'Total'}</span>
+          <strong>{money(own.have ? toBuyTotal(look, owned) : outfitTotal(look))}</strong>
+        </div>
       </div>
     </article>
   );

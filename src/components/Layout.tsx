@@ -1,12 +1,13 @@
 import { NavLink, Link, Outlet, ScrollRestoration, useLocation } from 'react-router-dom';
-import { brands, checkedOnLabel } from '../data';
+import { brands, checkedOnLabel, outfits, parseLookKey, pieces, variantCount } from '../data';
+import { UpdateToast } from './UpdateToast';
 import { savedStore, themeStore, type ThemePref } from '../lib/store';
 
 const LOAD_ID = Math.round(performance.timeOrigin);
 
 function Header() {
   const { pathname } = useLocation();
-  const saved = savedStore.use().length;
+  const saved = savedStore.use().filter((k) => parseLookKey(k)).length;
   const dark = pathname === '/';
   const tab = (to: string, label: string, extra?: React.ReactNode) => (
     <NavLink to={to} className={({ isActive }) => `tab${isActive ? ' is-active' : ''}`}>
@@ -46,6 +47,7 @@ function Footer() {
       <div className="wrap foot-inner">
         <div>
           <p className="foot-strong">Every link opened and checked {checkedOnLabel}. Prices change with sales.</p>
+          <p>{outfits.length} outfits · {variantCount} variants · {pieces.length} pieces · {brands.length} brands</p>
           <p>{brands.join(' · ')}</p>
           <p>Drawings are illustrations of each outfit’s colors and shapes, not product photos.</p>
         </div>
@@ -64,6 +66,7 @@ export function Layout() {
         <Outlet />
       </main>
       <Footer />
+      <UpdateToast />
       {/* The first entry of every page load has key "default"; make it unique per load so
           a fresh visit never restores some earlier page's scroll position. */}
       <ScrollRestoration getKey={(loc) => (loc.key === 'default' ? `load-${LOAD_ID}` : loc.key)} />

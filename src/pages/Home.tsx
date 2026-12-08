@@ -1,14 +1,18 @@
 import { Link } from 'react-router-dom';
-import { brands, chapters, checkedOnLabel, money, outfitByNumber, outfits, pieceById, pieces, swatchCss, useCount, usedColors } from '../data';
+import {
+  brands, chapters, checkedOnLabel, everydayShoeCount, golfCount, money, outfitByNumber, outfits, pieceById, pieces, swatchCss, useCount,
+  usedColors, variantCount,
+} from '../data';
 import { FlatLay } from '../components/FlatLay';
 import { Board } from '../components/bits';
 import { useMeta } from '../lib/useMeta';
 
+const NUM: Record<number, string> = { 5: 'Five', 6: 'Six', 7: 'Seven', 8: 'Eight', 9: 'Nine' };
 const FAN = [19, 69, 37].map((n) => outfitByNumber.get(n)!);
 const MOST_WORN = [...pieces].sort((a, b) => useCount[b.id] - useCount[a.id] || a.price - b.price).slice(0, 8);
 
 export function Home() {
-  useMeta(null, '110 outfits and 55 pieces, picked for 4′8″ with room to grow.');
+  useMeta(null, `${outfits.length} outfits, ${variantCount} variants and ${pieces.length} pieces, picked for 4′8″ with room to grow.`);
   return (
     <>
       <section className="cover">
@@ -19,10 +23,11 @@ export function Home() {
             <p className="cover-lede">Trendy, not crazy. Every outfit sized for 4′8″ with room to grow, with prices and a direct link for each piece.</p>
             <ul className="stats">
               <li><strong>{outfits.length}</strong> outfits</li>
-              <li><strong>3</strong> shoes + golf</li>
+              <li><strong>{variantCount}</strong> variants</li>
+              <li><strong>{everydayShoeCount}</strong> shoes{golfCount ? ' + golf' : ''}</li>
               <li><strong>{pieces.length}</strong> pieces</li>
               <li><strong>{brands.length}</strong> brands</li>
-              <li>Prices checked {checkedOnLabel}</li>
+              <li>Links checked {checkedOnLabel}</li>
             </ul>
             <div className="cover-cta">
               <Link to="/outfits" className="btn btn-light">See all outfits</Link>
@@ -41,7 +46,7 @@ export function Home() {
 
       <div className="wrap page">
         <section aria-labelledby="ch-h">
-          <h2 id="ch-h" className="section-title">Seven chapters</h2>
+          <h2 id="ch-h" className="section-title">{NUM[chapters.length] ?? chapters.length} chapters</h2>
           <div className="tiles">
             {chapters.map((ch) => (
               <Link key={ch.vibe.id} to={`/outfits#${ch.vibe.id}`} className="tile card">

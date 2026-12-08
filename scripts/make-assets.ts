@@ -6,7 +6,7 @@ import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { flatLayMarkup } from '../src/components/flatlayEngine';
-import { book, brands, outfitByNumber } from '../src/data';
+import { book, brands, outfitByNumber, variantCount } from '../src/data';
 
 const root = resolve(import.meta.dirname, '..');
 const font = (w: number) =>
@@ -34,7 +34,7 @@ p{font-size:26px;color:#c9cacc;margin:0;line-height:1.35}
 .b1{left:155px;top:20px;z-index:2;width:270px;height:301px}</style></head><body>
 <div class="l"><div class="k">Winter 2026 · Built from a wishlist and Pinterest saves</div><h1>The Fit Book</h1>
 <p>Trendy, not crazy. Sized for 4′8″ with room to grow.</p>
-<div class="s"><b>${book.outfits.length}</b> outfits · <b>${book.pieces.length}</b> pieces · <b>${brands.length}</b> brands</div></div>
+<div class="s"><b>${book.outfits.length}</b> outfits · <b>${variantCount}</b> variants · <b>${book.pieces.length}</b> pieces · <b>${brands.length}</b> brands</div></div>
 <div class="fan"><div class="b b0">${svg(19)}</div><div class="b b1">${svg(69)}</div><div class="b b2">${svg(37)}</div></div>
 </body></html>`;
 

@@ -1,6 +1,11 @@
 // End-to-end smoke test against a running preview (npm run build && npm run preview).
 // Usage: npx tsx scripts/smoke.ts [baseUrl]
 import { chromium } from 'playwright';
+import { applyVariant, outfitByNumber, outfits, ownedByDefault, slotsOf, variantLabel } from '../src/data';
+
+const N = outfits.length;
+const uniq = (nums: [number, number][]) =>
+  new Set(nums.flatMap(([n, v]) => slotsOf(applyVariant(outfitByNumber.get(n)!, v)).filter((s) => !ownedByDefault.includes(s.piece)).map((s) => `${s.piece}|${s.color}`))).size;
 
 const base = process.argv[2] ?? 'http://localhost:4173';
 const results: [string, boolean, string?][] = [];
@@ -18,10 +23,10 @@ await page.goto(base + '/outfits', { waitUntil: 'networkidle' });
 for (let i = 0; i < 400; i++) {
   const atEnd = await page.evaluate(() => { window.scrollBy(0, 700); return innerHeight + scrollY >= document.body.scrollHeight - 2; });
   await page.waitForTimeout(30);
-  if (atEnd && (await page.locator('.outfit-card .board svg[role=img]').count()) === 110) break;
+  if (atEnd && (await page.locator('.outfit-card .board svg[role=img]').count()) === N) break;
 }
-check('110 outfit cards render', (await page.locator('.outfit-card').count()) === 110, String(await page.locator('.outfit-card').count()));
-check('110 mockups render', (await page.locator('.outfit-card .board svg[role=img]').count()) === 110, String(await page.locator('.outfit-card .board svg[role=img]').count()));
+check(`${N} outfit cards render`, (await page.locator('.outfit-card').count()) === N, String(await page.locator('.outfit-card').count()));
+check(`${N} mockups render`, (await page.locator('.outfit-card .board svg[role=img]').count()) === N, String(await page.locator('.outfit-card .board svg[role=img]').count()));
 const ids = await page.evaluate(() => [...document.querySelectorAll('svg [id]')].map((e) => e.id));
 check('no duplicate SVG ids on page', new Set(ids).size === ids.length, `${ids.length} ids`);
 const shop = await page.evaluate(() => [...document.querySelectorAll('a[target=_blank]')].every((a) => (a as HTMLAnchorElement).rel.includes('noopener')));
@@ -30,7 +35,7 @@ check('every new-tab link has rel=noopener', shop);
 // Search
 await page.goto(base + '/outfits?q=camo', { waitUntil: 'networkidle' });
 const camo = await page.locator('.outfit-card').count();
-check('search "camo" filters', camo > 0 && camo < 110, `${camo} results`);
+check('search "camo" filters', camo > 0 && camo < N, `${camo} results`);
 
 // Budget filter
 await page.goto(base + '/outfits?max=130', { waitUntil: 'networkidle' });
@@ -53,18 +58,40 @@ check('ArrowRight goes to No. 24', page.url().endsWith('/outfits/24'));
 await page.keyboard.press('ArrowLeft');
 await page.waitForTimeout(200);
 check('ArrowLeft goes back to No. 23', page.url().endsWith('/outfits/23'));
-check('detail title tag set', (await page.title()).includes('Denim Jacket'));
-await page.getByRole('button', { name: 'Save' }).click();
+check('detail title tag set', (await page.title()).includes(outfitByNumber.get(23)!.name));
+await page.getByRole('button', { name: 'Save', exact: true }).click();
+
+// Variants: chip updates the URL, the board and the save button saves that variant
+const o23 = outfitByNumber.get(23)!;
+await page.getByRole('button', { name: variantLabel(o23, 2), exact: true }).click();
+await page.waitForTimeout(200);
+check('variant chip sets ?v=2', page.url().endsWith('/outfits/23?v=2'), page.url());
+check('variant chip is pressed', (await page.getByRole('button', { name: variantLabel(o23, 2), exact: true }).getAttribute('aria-pressed')) === 'true');
+await page.getByRole('button', { name: 'Save this variant' }).click();
+await page.getByRole('button', { name: 'Compare all' }).click();
+await page.waitForTimeout(300);
+const cmp = await page.evaluate(() => { const r = document.querySelector('.compare-row')!; return [r.scrollWidth, r.clientWidth, document.documentElement.scrollWidth]; });
+check('compare scrolls sideways on a phone, page does not', cmp[0] > cmp[1] && cmp[2] <= 390, cmp.join(' / '));
+check(`compare shows all ${o23.variants.length + 1} looks`, (await page.locator('.compare-card').count()) === o23.variants.length + 1);
 await page.goto(base + '/outfits/69', { waitUntil: 'networkidle' });
-await page.getByRole('button', { name: 'Save' }).click();
+await page.getByRole('button', { name: 'Save', exact: true }).click();
+
+// Owned: "I own this" lowers the left-to-buy total
+const firstOwn = page.getByRole('button', { name: 'I own this' }).first();
+const beforeTotal = await page.locator('.detail-total strong').textContent();
+await firstOwn.click();
+const afterTotal = await page.locator('.detail-total strong').textContent();
+check('"I own this" changes the total to left-to-buy', beforeTotal !== afterTotal && (await page.locator('.detail-total').textContent())!.includes('You own 1'), `${beforeTotal} -> ${afterTotal}`);
+await firstOwn.click();
 
 // Saved + checklist
 await page.goto(base + '/saved', { waitUntil: 'networkidle' });
 const items = await page.locator('.cl-list li').count();
-check('checklist shows unique pieces of 2 saved outfits', items === 7, `${items} items`);
+const expected = uniq([[23, 0], [23, 2], [69, 0]]);
+check('checklist shows unique pieces of the 3 saved looks', items === expected, `${items} items, expected ${expected}`);
 await page.locator('.cl-check').first().click();
 const left = await page.locator('.cl-head strong').textContent();
-check('checking an item updates left-to-buy', left!.startsWith('6 pieces'), left!);
+check('checking an item updates left-to-buy', left!.startsWith(`${expected - 1} pieces`), left!);
 await page.getByRole('button', { name: 'Copy list' }).click();
 const clip = await page.evaluate(() => navigator.clipboard.readText());
 check('copy list has links and sizes', clip.includes('https://') && clip.includes('size'), clip.split('\n')[0]);
@@ -114,7 +141,7 @@ await op.waitForTimeout(1500);
 await off.setOffline(true);
 await op.goto(base + '/outfits/42', { waitUntil: 'domcontentloaded' }).catch(() => {});
 await op.waitForTimeout(800);
-check('works offline after first visit', ((await op.locator('h1').textContent().catch(() => '')) ?? '').includes('Green on Navy'));
+check('works offline after first visit', ((await op.locator('h1').textContent().catch(() => '')) ?? '').includes(outfitByNumber.get(42)!.name));
 await off.close();
 
 check('no JS errors', errors.length === 0, errors.join('; '));

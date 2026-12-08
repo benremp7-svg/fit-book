@@ -1,17 +1,19 @@
+import { ownedByDefault } from '../data';
 import { useSyncExternalStore } from 'react';
 
 /** Tiny localStorage-backed set store. Never throws: storage may be blocked or full. */
-function createSetStore<T extends string | number>(key: string) {
+function createSetStore<T extends string | number>(key: string, fallback: T[] = [], fix: (v: unknown[]) => T[] = (v) => v as T[]) {
   let value: T[] = read();
   const listeners = new Set<() => void>();
 
   function read(): T[] {
     try {
       const raw = localStorage.getItem(key);
-      const parsed = raw ? JSON.parse(raw) : [];
-      return Array.isArray(parsed) ? parsed : [];
+      if (raw === null) return fallback;
+      const parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? fix(parsed) : fallback;
     } catch {
-      return [];
+      return fallback;
     }
   }
   function write(next: T[]) {
@@ -45,8 +47,11 @@ function createSetStore<T extends string | number>(key: string) {
   };
 }
 
-export const savedStore = createSetStore<number>('fb-saved');
+/** Saved looks: "23" for an outfit, "23:2" for its second variant. Older saves were plain numbers. */
+export const savedStore = createSetStore<string>('fb-saved', [], (v) => [...new Set(v.map(String))]);
 export const boughtStore = createSetStore<string>('fb-bought');
+/** Piece ids marked "I own this" on this device. Starts from the pieces the book marks as owned. */
+export const ownedStore = createSetStore<string>('fb-owned', ownedByDefault);
 
 export type ThemePref = 'system' | 'light' | 'dark';
 let theme: ThemePref = (() => {
